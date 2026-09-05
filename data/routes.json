@@ -1,0 +1,5 @@
+{
+  "/api/FormTemplates/:id/definition": "/FormTemplateDefinitions/:id",
+  "/api/Submissions/Stage": "/StagedSubmissions",
+  "/api/*": "/$1"
+}

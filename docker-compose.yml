@@ -1,0 +1,12 @@
+services:
+  json-server:
+    build:
+      context: .
+      args:
+        PORT: ${CONTAINER_PORT:-4000}
+    container_name: json-server
+    ports:
+      - "${HOST_PORT:-4000}:${CONTAINER_PORT:-4000}"
+    volumes:
+      - ./data:/data
+    restart: unless-stopped

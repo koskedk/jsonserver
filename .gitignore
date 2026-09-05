@@ -1,0 +1,3 @@
+# Mutable API data — json-server rewrites db.json on every write
+data/db.json
+data/db.json.bak
